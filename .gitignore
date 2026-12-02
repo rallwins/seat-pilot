@@ -6,3 +6,5 @@ node_modules
 *.db-journal
 .vercel
 coverage
+work/
+*.tsbuildinfo
