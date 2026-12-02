@@ -16,7 +16,7 @@ The first request initializes and seeds the local `file:local.db` database. To r
 
 ## Deployment
 
-Live Vercel URL: pending deployment.
+Live Vercel URL: [https://seat-pilot.vercel.app](https://seat-pilot.vercel.app).
 
 Import this repo in Vercel; optionally set `TURSO_DATABASE_URL` / `TURSO_AUTH_TOKEN` for shared state. When `TURSO_DATABASE_URL` is absent in production, the app uses `/tmp/seats.db` and shows a visible demo-mode banner because state is per instance. `ALLOW_RESET=true` enables the demo reset endpoint.
 
