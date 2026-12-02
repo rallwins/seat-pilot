@@ -3,6 +3,7 @@ import { db, demoMode, initializeDatabase } from "@/lib/database";
 import { getStats } from "@/lib/seats";
 
 export const runtime = "nodejs";
+export const dynamic = "force-dynamic";
 
 export async function GET() {
   await initializeDatabase();
